@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Dharshana2023/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Dharshana2023/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/Dharshana2023/leetcode/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/Dharshana2023/leetcode/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/Dharshana2023/leetcode/tree/master/0292-nim-game) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dharshana2023/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Dharshana2023/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/Dharshana2023/leetcode/tree/master/0029-divide-two-integers) |
 | [0190-reverse-bits](https://github.com/Dharshana2023/leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Dharshana2023/leetcode/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/Dharshana2023/leetcode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/Dharshana2023/leetcode/tree/master/0338-counting-bits) |
 | [0401-binary-watch](https://github.com/Dharshana2023/leetcode/tree/master/0401-binary-watch) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Dharshana2023/leetcode/tree/master/0693-binary-number-with-alternating-bits) |
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Dharshana2023/leetcode/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/Dharshana2023/leetcode/tree/master/0075-sort-colors) |
 | [0242-valid-anagram](https://github.com/Dharshana2023/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Dharshana2023/leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Dharshana2023/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Dharshana2023/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0761-special-binary-string](https://github.com/Dharshana2023/leetcode/tree/master/0761-special-binary-string) |
@@ -142,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Dharshana2023/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/Dharshana2023/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0238-product-of-array-except-self](https://github.com/Dharshana2023/leetcode/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/Dharshana2023/leetcode/tree/master/0268-missing-number) |
 | [0322-coin-change](https://github.com/Dharshana2023/leetcode/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/Dharshana2023/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dharshana2023/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -198,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Dharshana2023/leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Dharshana2023/leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Dharshana2023/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Dharshana2023/leetcode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/Dharshana2023/leetcode/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/Dharshana2023/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/Dharshana2023/leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -246,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Dharshana2023/leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/Dharshana2023/leetcode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Dharshana2023/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0374-guess-number-higher-or-lower](https://github.com/Dharshana2023/leetcode/tree/master/0374-guess-number-higher-or-lower) |
